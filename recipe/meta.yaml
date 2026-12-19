@@ -3,7 +3,7 @@
 
 package:
   name: r-gghighlight
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c1bfc816ee17107329cfb46f3b0cc76b0d131268c217e205a4bfc0e5d4d42946
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
